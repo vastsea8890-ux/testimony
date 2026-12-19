@@ -13,6 +13,7 @@
 :root{
   --bg:#fbfaf7; --fg:#1d1d1f; --muted:#6e6e73; --rule:#e4e1da; --accent:#1f6fb2;
   --bar:rgba(251,250,247,.86); --seg:#ecebe6; --seg-on:#ffffff; --flash:rgba(31,111,178,.10);
+  --card:#f4f1ea;
   --header:3.75rem;
   color-scheme:light dark;
 }
@@ -20,6 +21,7 @@
   :root{
     --bg:#121214; --fg:#ecebe8; --muted:#9b9ba1; --rule:#2c2c30; --accent:#7db6ea;
     --bar:rgba(18,18,20,.86); --seg:#26262a; --seg-on:#3a3a40; --flash:rgba(125,182,234,.14);
+    --card:#1b1b1f;
   }
 }
 *{box-sizing:border-box}
@@ -52,6 +54,14 @@ article p.here{background:var(--flash);transition:none}
 #ja p{letter-spacing:.03em;line-break:strict}
 #en p{font-family:"Iowan Old Style","Charter","Georgia","Times New Roman",serif;line-height:1.7;letter-spacing:.003em}
 #en h1{font-family:"Iowan Old Style","Charter","Georgia","Times New Roman",serif;letter-spacing:0}
+details.full-ver{margin-top:2.5rem;border:1px solid var(--rule);border-radius:.85rem;background:var(--card);padding:0}
+details.full-ver summary{list-style:none;cursor:pointer;padding:1rem 1.25rem;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:1rem;font-weight:600;color:var(--accent);display:flex;align-items:center;justify-content:space-between;gap:.75rem;-webkit-tap-highlight-color:transparent}
+details.full-ver summary::-webkit-details-marker{display:none}
+details.full-ver summary::after{content:"▸";font-size:1.1em;transition:transform .2s ease;flex:none}
+details.full-ver[open] summary::after{transform:rotate(90deg)}
+details.full-ver[open] summary{border-bottom:1px solid var(--rule)}
+.full-body{padding:1.25rem 1.25rem .75rem}
+.full-note{margin:0 0 1.25rem!important;padding:0!important;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif!important;font-size:.9rem;line-height:1.6!important;color:var(--muted);text-align:left!important}
 footer{max-width:40rem;margin:0 auto;padding:0 1.375rem 3rem;color:var(--muted);font-size:.875rem;letter-spacing:.04em}
 footer span{display:block;border-top:1px solid var(--rule);padding-top:1.25rem}
 </style>
@@ -75,60 +85,99 @@ footer span{display:block;border-top:1px solid var(--rule);padding-top:1.25rem}
 <h1>受洗见证</h1>
 <p class="name">胡顺</p>
 <hr class="rule">
-<p data-i="1">各位弟兄姊妹，平安！我是胡顺。我开始对基督信仰感兴趣，是因为听到了一群传教士的故事。一百多年前，他们从很远的地方来到中国。有人一住就是几十年，有人最后把命留在了中国。</p>
-<p data-i="2">我是 2021 年听到这些故事的。那时，我偶然在 YouTube 上看到有人讲福泽谕吉的「脱亚入欧」。我很惊讶，那么早就有人这么严厉地批评东亚的旧文化，就去找别人的视频接着看。后来找到的那位博主也讲福泽谕吉，但他讲得更多的是中国自己的历史。也是从他那里，我听到了清朝末年来中国的传教士做过的那些事。</p>
-<p data-i="3">那时候的中国贫穷、落后，就算在北京这样的城里，也没有一家像样的医院，也没有一所像样的现代学校。重男轻女很普遍，女孩子一般不让上学；女婴刚生下来，就可能被遗弃，甚至被溺死；很多女孩年纪很小，家里就给她缠足。这些事不管城里乡下、穷人富人，一代一代传下来，大家早就习以为常。传教士来了以后，从城里到偏远的乡下，他们办医院、办学校，让女孩子也能上学，反对缠足，把被遗弃的女婴接回来养。</p>
-<p data-i="4">我听了很受震动。想想看，他们要是留在自己的国家，生活条件会好得多，家人朋友也都在身边。为什么愿意放下这些，跑到一个又远又穷、连语言都不通的地方，去照顾一群素不相识的人？他们到底信什么，才愿意这样过一辈子？我当时想不明白，就开始到处找传教士的故事来看。</p>
-<p data-i="5">那几个月里，我看了很多传教士的事迹，越看心里越火热。我渐渐看到，他们做的这些，原来都是出于神的爱。不过圣经里讲的救恩这些，我那时还不明白。</p>
-<p data-i="6">在那之前，我在网上看了好几年讲社会和制度的内容，以为中国人今天的处境，问题出在制度上，还以为自己找到了光。看了这些历史，我才慢慢明白，更根本的原因是人不认识神。以前那道光，看得越久越说不通；这一次，不是我自己找到了光，而是有一道光照进了我心里，一直没有熄灭。现在回头看，我相信那是神在呼唤我。</p>
-<p data-i="7">2022 年我来到日本，可是之后三年多，我都没有走进教会。那几年我的睡眠非常差，常常整夜睡不着，白天也疲惫不堪，还看过好几个医生。去年我换了工作，花了整整一年，慢慢把身体和生活调整过来。等工作和身体都稳定下来，今年我才终于走进了教会。</p>
-<p data-i="8">一开始我去的是一间以英语和日语为主的教会，去了两个多月，因为语言的隔阂，总觉得没法真正深入信仰。今年七月中旬，我来到了 TMC，这里有中文牧师。现在回头想，我没有早几年走进教会，我相信这也是神的安排。TMC 离我家这么远，凭我自己很难找到，今年却是 ChatGPT 把它推荐给了我。说不定神不光在等我，还在等 ChatGPT 升级。时候一到，祂就把我带到了程牧师和师母身边。</p>
-<p data-i="9">TMC 不大，但这几个月，程牧师和师母一步一步带着我：读经、祷告、上课、听道，大大小小的聚会，连退修会也带我去了。他们还带我参加读经小组，介绍我认识不同的弟兄姊妹。读经小组在一位弟兄提供的地方聚会，他常常把自己种的菜带来分给大家。弟兄姊妹们也常常关心我。我本来是个很悲观的人，心里一直缺爱。在教会里，我一点一点感受到被爱，就像在慢慢充电一样。婚姻、工作、在日本的生活，这些让我忧虑的事都还在，但我不再觉得是一个人在扛了。以前我总是先盯着别人的缺点，现在也会先去看别人的优点。我在自己身上看到，人心真的会变。</p>
-<p data-i="10">如果说 2021 年，是神在我心里呼唤我；那么在 TMC，神是透过程牧师、师母和弟兄姊妹的手，把我领进了祂的家。</p>
-<p data-i="11">前不久，美国一间教会的潘牧师夫妇和陈弟兄夫妇来日本短宣，程牧师介绍他们来看我。我住的地方很偏，坐了电车还得转公交，平时请朋友来玩，大家都嫌远。可他们四位都已经不年轻了，还是专程找到我家里来，还请我吃了饭。我们之前从没见过面，他们却像家人一样关心我在日本的生活。我亲身体会到，当年那些传教士身上的爱，今天还在继续。</p>
-<p data-i="12">从当年那个「他们到底信什么」的问题开始，我找了好几年。现在我知道，他们信的是耶稣；我一直在找的那道光，我相信也是耶稣。</p>
-<p data-i="13">以前我看问题，总是看社会、看别人。这几个月读经、听道，我才回过头来看自己：我总以为自己是对的，其实常常是错的。我承认，我是一个罪人，靠自己救不了自己，需要耶稣来救我。很多道理我还只懂一点，信心也还在慢慢长，但我愿意相信耶稣，以后跟着祂走。</p>
-<p data-i="14">所以今天，我在神和大家面前受洗，公开承认耶稣基督是我的救主。谢谢程牧师和师母，谢谢读经小组和所有关心我的弟兄姊妹。</p>
+<p data-i="s1">各位弟兄姊妹，平安！我是胡顺。我开始对基督信仰感兴趣，是因为 2021 年听到了一群传教士的故事。一百多年前，他们来到中国。那时候就算在北京这样的城里，也没有一家像样的医院。女孩子一般不让上学，很多女孩年纪很小，家里就给她缠足；女婴刚生下来，就可能被遗弃，甚至被溺死。传教士一直走到偏远的乡下，他们办医院、办学校，让女孩子也能上学，反对缠足，把被遗弃的女婴接回来养。</p>
+<p data-i="s2">我听了很受震动。他们为什么愿意放下舒服的生活，跑到一个又远又穷、连语言都不通的地方，去照顾素不相识的人？他们到底信什么？我开始到处找传教士的故事来看，渐渐看到，他们做的这些，原来都是出于神的爱。在那之前，我以为中国人今天的处境，问题出在制度上，还以为自己找到了光。看了这些历史，我才慢慢明白：更根本的原因是人不认识神。现在回头看，我相信那是神在呼唤我。</p>
+<p data-i="s3">2022 年我来到日本，可是之后三年多，我都没有走进教会。那几年我的睡眠非常差。今年七月，ChatGPT 给我推荐了 TMC，尽管它离我家很远。说不定神不光在等我，还在等 ChatGPT 升级。</p>
+<p data-i="s4">这几个月，程牧师和师母一步一步带着我读经、祷告、听道。他们还带我参加读经小组，弟兄姊妹们也常常关心我。我本来是个很悲观的人，心里一直缺爱。在教会里，我一点一点感受到被爱，就像在慢慢充电一样。婚姻、工作这些让我忧虑的事都还在，但我不再觉得是一个人在扛了。</p>
+<p data-i="s5">前不久，潘牧师夫妇和陈弟兄夫妇来日本短宣。我住的地方很偏，他们还是专程找到我家里来看我。我亲眼看到，当年那些传教士身上的爱，今天还在继续。</p>
+<p data-i="s6">一切都从那个问题开始：「他们到底信什么？」我找了好几年。现在我知道，他们信的是耶稣；我一直在找的那道光，我相信也是耶稣。这几个月读经、听道，我也开始回过头来看自己。我总以为自己是对的，其实常常是错的。我承认，我是一个罪人，靠自己救不了自己，需要耶稣来救我。我的信心还在慢慢长，但我愿意相信耶稣，以后跟着祂走。</p>
+<p data-i="s7">所以今天，我在神和大家面前受洗，公开承认耶稣基督是我的救主。谢谢程牧师和师母，谢谢读经小组和所有关心我的弟兄姊妹。</p>
+<details class="full-ver">
+<summary>展开阅读详细完整版</summary>
+<div class="full-body">
+<p class="full-note">以下为更详细的完整版记录（现场分享的是上方精简版）：</p>
+<p data-i="f1">各位弟兄姊妹，平安！我是胡顺。我开始对基督信仰感兴趣，是因为听到了一群传教士的故事。一百多年前，他们从很远的地方来到中国。有人一住就是几十年，有人最后把命留在了中国。</p>
+<p data-i="f2">我是 2021 年听到这些故事的。那时，我偶然在 YouTube 上看到有人讲福泽谕吉的「脱亚入欧」。我很惊讶，那么早就有人这么严厉地批评东亚的旧文化，就去找别人的视频接着看。后来找到的那位博主也讲福泽谕吉，但他讲得更多的是中国自己的历史。也是从他那里，我听到了清朝末年来中国的传教士做过的那些事。</p>
+<p data-i="f3">那时候的中国贫穷、落后，就算在北京这样的城里，也没有一家像样的医院，也没有一所像样的现代学校。重男轻女很普遍，女孩子一般不让上学；女婴刚生下来，就可能被遗弃，甚至被溺死；很多女孩年纪很小，家里就给她缠足。这些事不管城里乡下、穷人富人，一代一代传下来，大家早就习以为常。传教士来了以后，从城里到偏远的乡下，他们办医院、办学校，让女孩子也能上学，反对缠足，把被遗弃的女婴接回来养。</p>
+<p data-i="f4">我听了很受震动。想想看，他们要是留在自己的国家，生活条件会好得多，家人朋友也都在身边。为什么愿意放下这些，跑到一个又远又穷、连语言都不通的地方，去照顾一群素不相识的人？他们到底信什么，才愿意这样过一辈子？我当时想不明白，就开始到处找传教士的故事来看。</p>
+<p data-i="f5">那几个月里，我看了很多传教士的事迹，越看心里越火热。我渐渐看到，他们做的这些，原来都是出于神的爱。不过圣经里讲的救恩这些，我那时还不明白。</p>
+<p data-i="f6">在那之前，我在网上看了好几年讲社会和制度的内容，以为中国人今天的处境，问题出在制度上，还以为自己找到了光。看了这些历史，我才慢慢明白，更根本的原因是人不认识神。以前那道光，看得越久越说不通；这一次，不是我自己找到了光，而是有一道光照进了我心里，一直没有熄灭。现在回头看，我相信那是神在呼唤我。</p>
+<p data-i="f7">2022 年我来到日本，可是之后三年多，我都没有走进教会。那几年我的睡眠非常差，常常整夜睡不着，白天也疲惫不堪，还看过好几个医生。去年我换了工作，花了整整一年，慢慢把身体和生活调整过来。等工作和身体都稳定下来，今年我才终于走进了教会。</p>
+<p data-i="f8">一开始我去的是一间以英语和日语为主的教会，去了两个多月，因为语言的隔阂，总觉得没法真正深入信仰。今年七月中旬，我来到了 TMC，这里有中文牧师。现在回头想，我没有早几年走进教会，我相信这也是神的安排。TMC 离我家这么远，凭我自己很难找到，今年却是 ChatGPT 把它推荐给了我。说不定神不光在等我，还在等 ChatGPT 升级。时候一到，祂就把我带到了程牧师和师母身边。</p>
+<p data-i="f9">TMC 不大，但这几个月，程牧师和师母一步一步带着我：读经、祷告、上课、听道，大大小小的聚会，连退修会也带我去了。他们还带我参加读经小组，介绍我认识不同的弟兄姊妹。读经小组在一位弟兄提供的地方聚会，他常常把自己种的菜带来分给大家。弟兄姊妹们也常常关心我。我本来是个很悲观的人，心里一直缺爱。在教会里，我一点一点感受到被爱，就像在慢慢充电一样。婚姻、工作、在日本的生活，这些让我忧虑的事都还在，但我不再觉得是一个人在扛了。以前我总是先盯着别人的缺点，现在也会先去看别人的优点。我在自己身上看到，人心真的会变。</p>
+<p data-i="f10">如果说 2021 年，是神在我心里呼唤我；那么在 TMC，神是透过程牧师、师母和弟兄姊妹的手，把我领进了祂的家。</p>
+<p data-i="f11">前不久，美国一间教会的潘牧师夫妇和陈弟兄夫妇来日本短宣，程牧师介绍他们来看我。我住的地方很偏，坐了电车还得转公交，平时请朋友来玩，大家都嫌远。可他们四位都已经不年轻了，还是专程找到我家里来，还请我吃了饭。我们之前从没见过面，他们却像家人一样关心我在日本的生活。我亲身体会到，当年那些传教士身上的爱，今天还在继续。</p>
+<p data-i="f12">从当年那个「他们到底信什么」的问题开始，我找了好几年。现在我知道，他们信的是耶稣；我一直在找的那道光，我相信也是耶稣。</p>
+<p data-i="f13">以前我看问题，总是看社会、看别人。这几个月读经、听道，我才回过头来看自己：我总以为自己是对的，其实常常是错的。我承认，我是一个罪人，靠自己救不了自己，需要耶稣来救我。很多道理我还只懂一点，信心也还在慢慢长，但我愿意相信耶稣，以后跟着祂走。</p>
+<p data-i="f14">所以今天，我在神和大家面前受洗，公开承认耶稣基督是我的救主。谢谢程牧师和师母，谢谢读经小组和所有关心我的弟兄姊妹。</p>
+</div>
+</details>
 </article>
 <article id="ja" lang="ja">
 <p class="kicker">2026年12月20日 · TMC</p>
 <h1>洗礼の証し</h1>
 <p class="name">胡順</p>
 <hr class="rule">
-<p data-i="1">兄弟姉妹の皆さん、こんにちは。胡順と申します。私がキリスト教の信仰に関心を持つようになったのは、ある宣教師たちの物語を聞いたことがきっかけでした。百年以上前、彼らは遠い国から中国にやって来ました。何十年もそこで暮らした人もいれば、最後に中国で命をささげた人もいました。</p>
-<p data-i="2">私がこうした話を聞いたのは、2021年のことです。その頃、私はたまたまYouTubeで、ある人が福沢諭吉の「脱亜入欧」について話しているのを見ました。そんなに早い時代に、東アジアの古い文化をこれほど厳しく批判した人がいたことに、私はとても驚き、ほかの人の動画も探して見るようになりました。そうして見つけた発信者も福沢諭吉について話していましたが、それ以上に、中国自身の歴史について語っていました。清朝末期に中国に来た宣教師たちがしたことを知ったのも、その人を通してでした。</p>
-<p data-i="3">当時の中国は貧しく、遅れていました。北京のような都会でさえ、病院らしい病院は一つもなく、近代的な学校らしい学校も一つもありませんでした。男の子を重んじ、女の子を軽んじる考え方が広く根づいていて、女の子はふつう学校に行かせてもらえませんでした。生まれたばかりの女の子が捨てられたり、水に沈められて殺されたりすることさえありました。多くの女の子は、まだ幼いうちから家族に纏足をさせられました。こうしたことは、都会でも農村でも、貧しい家でも裕福な家でも代々受け継がれ、人々はすっかり当たり前のことだと思っていました。宣教師たちがやって来ると、都会から辺鄙な農村まで、病院や学校を建て、女の子も学校に通えるようにし、纏足に反対し、捨てられた女の子を引き取って育てました。</p>
-<p data-i="4">私は大きな衝撃を受けました。考えてみてください。もし自分の国にとどまっていたら、ずっと良い暮らしができて、家族や友人もそばにいたはずです。なぜそれを手放して、遠く貧しい、言葉も通じない土地へ行き、見ず知らずの人々の世話をしようと思えたのでしょうか。いったい何を信じていたから、こんな生き方ができたのでしょうか。当時の私にはわからず、宣教師たちの物語をあちこち探して読むようになりました。</p>
-<p data-i="5">その数か月、私は宣教師たちの話をたくさん読み、読めば読むほど、心が熱く燃えるようでした。そして少しずつ、彼らがしたことはすべて、神さまの愛から出たものだったのだと見えてきました。ただ、聖書が語る救いについては、その頃はまだわかっていませんでした。</p>
-<p data-i="6">それまでの私は、何年もネットで社会や制度について論じる内容を見ていて、今の中国の人々が置かれている状況は制度に問題があるからだと思い、自分は光を見つけたとさえ思っていました。けれども、こうした歴史を知って、少しずつわかってきました。もっと根本的な原因は、人が神さまを知らないことなのだと。以前の光は、見続けるほど筋が通らなくなりました。でも今度は、私が自分で光を見つけたのではありません。一筋の光が私の心に差し込んできて、ずっと消えることがありませんでした。今振り返ると、あれは神さまが私を呼んでくださっていたのだと信じています。</p>
-<p data-i="7">2022年に日本に来ましたが、それから3年あまり、私は教会に足を運びませんでした。その数年、私は睡眠がとても悪く、一晩中眠れないこともよくあり、昼間もぐったりしていました。何人ものお医者さんに診てもらいました。昨年、私は転職し、まる1年かけて、体と生活を少しずつ立て直しました。仕事も体も落ち着いて、今年ようやく教会に足を運ぶことができました。</p>
-<p data-i="8">最初に行ったのは、英語と日本語が中心の教会でした。2か月あまり通いましたが、言葉の壁があって、なかなか信仰を深められないと感じていました。今年の7月中旬、中国語の牧師がいるTMCに来ました。今振り返ると、私が数年早く教会に行かなかったことも、神さまのご計画だったと信じています。TMCは私の家からとても遠く、自分の力ではなかなか見つけられなかったでしょう。それなのに今年、ChatGPTがTMCをすすめてくれたのです。もしかすると神さまは、私を待っていてくださっただけでなく、ChatGPTのバージョンアップまで待っていてくださったのかもしれません。そして時が来ると、神さまは私を程先生と奥様のもとへ導いてくださいました。</p>
-<p data-i="9">TMCは大きな教会ではありませんが、この数か月、程先生と奥様は一歩一歩私を導いてくださいました。一緒に聖書を読み、祈り、学びのクラスや説教にも誘ってくださり、大小さまざまな集会、さらに修養会にまで連れて行ってくださいました。聖書を読む会にも連れて行ってくださり、いろいろな兄弟姉妹を紹介してくださいました。聖書を読む会は、ある兄弟が提供してくださった場所で集まっています。その方は、ご自分で育てた野菜をよく持って来て、皆に分けてくださいます。兄弟姉妹も、いつも私のことを気にかけてくださいます。私はもともととても悲観的な人間で、心の中でずっと愛に飢えていました。教会の中で、少しずつ愛されていることを感じ、まるでゆっくり充電されていくようでした。結婚、仕事、日本での生活など、心配なことは今もあります。でも、もう一人で抱えているとは感じなくなりました。以前はまず人の欠点に目が行っていましたが、今はまず人の良いところも見るようになりました。人の心は本当に変わるのだと、私は自分自身を通して知りました。</p>
-<p data-i="10">2021年に、神さまが私の心に呼びかけてくださったのだとすれば、TMCでは、神さまは程先生と奥様、そして兄弟姉妹の手を通して、私をご自分の家に導き入れてくださいました。</p>
-<p data-i="11">少し前、アメリカのある教会の潘先生ご夫妻と陳兄弟ご夫妻が、短期宣教で日本に来られました。程先生の紹介で、私に会いに来てくださいました。私の住んでいる所はとても不便で、電車に乗ったあと、さらにバスに乗り換えなければなりません。ふだん友だちを誘っても、みんな遠いと言います。でも、あの4人はもう若くないのに、わざわざ私の家まで訪ねて来てくださり、食事までごちそうしてくださいました。それまで一度も会ったことがなかったのに、まるで家族のように、私の日本での生活を気にかけてくださいました。私は身をもって知りました。あの宣教師たちが持っていた愛は、今も続いているのだと。</p>
-<p data-i="12">あの頃の「彼らはいったい何を信じていたのか」という問いから始まって、私は何年も探し続けてきました。今は、彼らが信じていたのはイエスさまだったと知っています。私がずっと探していたあの光も、イエスさまだと信じています。</p>
-<p data-i="13">以前の私は、物事を見るとき、いつも社会や他人のことばかり見ていました。この数か月、聖書を読み、説教を聞く中で、ようやく自分自身を振り返るようになりました。私はいつも自分が正しいと思っていましたが、実はよく間違っていました。私は、自分が罪人であることを認めます。自分の力では自分を救うことができず、イエスさまに救っていただく必要があります。まだ少ししかわかっていないことも多く、信仰もゆっくり育っているところです。それでも私はイエスさまを信じ、これからイエスさまについて歩んでいきたいと思います。</p>
-<p data-i="14">ですから今日、私は神さまと皆さんの前で洗礼を受け、イエス・キリストが私の救い主であることを、公に告白します。程先生と奥様、聖書を読む会の皆さん、そして私を気にかけてくださったすべての兄弟姉妹に、心から感謝します。</p>
+<p data-i="s1">兄弟姉妹の皆さん、こんにちは。胡順と申します。私がキリスト教の信仰に関心を持つようになったのは、2021年に宣教師たちの物語を聞いたことがきっかけでした。百年以上前、彼らは中国にやって来ました。当時は、北京のような都会でさえ、病院らしい病院は一つもありませんでした。女の子はふつう学校に行かせてもらえず、多くの女の子は幼いうちから纏足をさせられました。生まれたばかりの女の子が捨てられたり、水に沈められて殺されたりすることさえありました。宣教師たちは辺鄙な農村まで出向き、病院や学校を建て、女の子も学校に通えるようにし、纏足に反対し、捨てられた女の子を引き取って育てました。</p>
+<p data-i="s2">私は大きな衝撃を受けました。なぜ彼らは快適な暮らしを手放して、遠く貧しく、言葉も通じない土地へ行き、一度も会ったことのない人々の世話をしようとしたのでしょうか。彼らはいったい何を信じていたのでしょうか。私は宣教師たちの物語をあちこち探して読むようになり、少しずつ、彼らがしたことはすべて神さまの愛から出たものだったのだと見えてきました。それまでの私は、今の中国の人々が置かれている状況は制度に問題があるからだと思い、自分は光を見つけたとさえ思っていました。けれども、こうした歴史を知って、もっと根本的な原因は人が神さまを知らないことなのだとわかってきました。今振り返ると、あれは神さまが私を呼んでくださっていたのだと信じています。</p>
+<p data-i="s3">2022年に日本に来ましたが、それから3年あまり、私は教会に足を運びませんでした。その数年、私の睡眠はとても悪かったのです。そして今年の7月、家からはとても遠いのに、ChatGPTがTMCをすすめてくれました。もしかすると神さまは、私を待っていてくださっただけでなく、ChatGPTのバージョンアップまで待っていてくださったのかもしれません。</p>
+<p data-i="s4">この数か月、程先生と奥様は一歩一歩、私を導いてくださいました。聖書を読み、祈り、説教を聞くことを教えてくださり、聖書を読む会にも連れて行ってくださいました。兄弟姉妹もいつも私を気にかけてくださいます。私はもともととても悲観的な人間で、心の奥ではずっと愛に飢えていました。教会の中で、少しずつ愛されていることを感じ、まるでゆっくり充電されていくようです。結婚や仕事など、心配なことは今もありますが、もう一人で抱えているとは感じなくなりました。</p>
+<p data-i="s5">少し前、潘先生ご夫妻と陳兄弟ご夫妻が短期宣教で日本に来られました。私の家は本当に不便な所にあるのに、わざわざ私に会うためだけに家まで訪ねて来てくださいました。あの宣教師たちが持っていた愛が、今も続いていることを、私は自分の目で確かめました。</p>
+<p data-i="s6">すべては「彼らはいったい何を信じていたのか」という問いから始まりました。私は何年も探し続けました。今は、彼らが信じていたのはイエスさまだったと知っています。そして、私がずっと探していたあの光も、イエスさまだと信じています。この数か月、聖書を読み、説教を聞く中で、自分自身を見つめ直すようにもなりました。私はいつも自分が正しいと思っていましたが、実はよく間違っていました。私は自分が罪人であることを認めます。自分の力では自分を救うことができず、イエスさまに救っていただく必要があります。私の信仰はまだゆっくり育っているところですが、イエスさまを信じ、これからイエスさまについて歩んでいきたいと思います。</p>
+<p data-i="s7">ですから今日、私は神さまと皆さんの前で洗礼を受け、イエス・キリストが私の救い主であることを公に告白します。程先生と奥様、聖書を読む会の皆さん、そして私を気にかけてくださったすべての兄弟姉妹に、心から感謝します。</p>
+<details class="full-ver">
+<summary>より詳しい全文を読む</summary>
+<div class="full-body">
+<p class="full-note">以下はより詳しい全文です（礼拝では上の短縮版をお話ししています）：</p>
+<p data-i="f1">兄弟姉妹の皆さん、こんにちは。胡順と申します。私がキリスト教の信仰に関心を持つようになったのは、ある宣教師たちの物語を聞いたことがきっかけでした。百年以上前、彼らは遠い国から中国にやって来ました。何十年もそこで暮らした人もいれば、最後に中国で命をささげた人もいました。</p>
+<p data-i="f2">私がこうした話を聞いたのは、2021年のことです。その頃、私はたまたまYouTubeで、ある人が福沢諭吉の「脱亜入欧」について話しているのを見ました。そんなに早い時代に、東アジアの古い文化をこれほど厳しく批判した人がいたことに、私はとても驚き、ほかの人の動画も探して見るようになりました。そうして見つけた発信者も福沢諭吉について話していましたが、それ以上に、中国自身の歴史について語っていました。清朝末期に中国に来た宣教師たちがしたことを知ったのも、その人を通してでした。</p>
+<p data-i="f3">当時の中国は貧しく、遅れていました。北京のような都会でさえ、病院らしい病院は一つもなく、近代的な学校らしい学校も一つもありませんでした。男の子を重んじ、女の子を軽んじる考え方が広く根づいていて、女の子はふつう学校に行かせてもらえませんでした。生まれたばかりの女の子が捨てられたり、水に沈められて殺されたりすることさえありました。多くの女の子は、まだ幼いうちから家族に纏足をさせられました。こうしたことは、都会でも農村でも、貧しい家でも裕福な家でも代々受け継がれ、人々はすっかり当たり前のことだと思っていました。宣教師たちがやって来ると、都会から辺鄙な農村まで、病院や学校を建て、女の子も学校に通えるようにし、纏足に反対し、捨てられた女の子を引き取って育てました。</p>
+<p data-i="f4">私は大きな衝撃を受けました。考えてみてください。もし自分の国にとどまっていたら、ずっと良い暮らしができて、家族や友人もそばにいたはずです。なぜそれを手放して、遠く貧しい、言葉も通じない土地へ行き、見ず知らずの人々の世話をしようと思えたのでしょうか。いったい何を信じていたから、こんな生き方ができたのでしょうか。当時の私にはわからず、宣教師たちの物語をあちこち探して読むようになりました。</p>
+<p data-i="f5">その数か月、私は宣教師たちの話をたくさん読み、読めば読むほど、心が熱く燃えるようでした。そして少しずつ、彼らがしたことはすべて、神さまの愛から出たものだったのだと見えてきました。ただ、聖書が語る救いについては、その頃はまだわかっていませんでした。</p>
+<p data-i="f6">それまでの私は、何年もネットで社会や制度について論じる内容を見ていて、今の中国の人々が置かれている状況は制度に問題があるからだと思い、自分は光を見つけたとさえ思っていました。けれども、こうした歴史を知って、少しずつわかってきました。もっと根本的な原因は、人が神さまを知らないことなのだと。以前の光は、見続けるほど筋が通らなくなりました。でも今度は、私が自分で光を見つけたのではありません。一筋の光が私の心に差し込んできて、ずっと消えることがありませんでした。今振り返ると、あれは神さまが私を呼んでくださっていたのだと信じています。</p>
+<p data-i="f7">2022年に日本に来ましたが、それから3年あまり、私は教会に足を運びませんでした。その数年、私は睡眠がとても悪く、一晩中眠れないこともよくあり、昼間もぐったりしていました。何人ものお医者さんに診てもらいました。昨年、私は転職し、まる1年かけて、体と生活を少しずつ立て直しました。仕事も体も落ち着いて、今年ようやく教会に足を運ぶことができました。</p>
+<p data-i="f8">最初に行ったのは、英語と日本語が中心の教会でした。2か月あまり通いましたが、言葉の壁があって、なかなか信仰を深められないと感じていました。今年の7月中旬、中国語の牧師がいるTMCに来ました。今振り返ると、私が数年早く教会に行かなかったことも、神さまのご計画だったと信じています。TMCは私の家からとても遠く、自分の力ではなかなか見つけられなかったでしょう。それなのに今年、ChatGPTがTMCをすすめてくれたのです。もしかすると神さまは、私を待っていてくださっただけでなく、ChatGPTのバージョンアップまで待っていてくださったのかもしれません。そして時が来ると、神さまは私を程先生と奥様のもとへ導いてくださいました。</p>
+<p data-i="f9">TMCは大きな教会ではありませんが、この数か月、程先生と奥様は一歩一歩私を導いてくださいました。一緒に聖書を読み、祈り、学びのクラスや説教にも誘ってくださり、大小さまざまな集会、さらに修養会にまで連れて行ってくださいました。聖書を読む会にも連れて行ってくださり、いろいろな兄弟姉妹を紹介してくださいました。聖書を読む会は、ある兄弟が提供してくださった場所で集まっています。その方は、ご自分で育てた野菜をよく持って来て、皆に分けてくださいます。兄弟姉妹も、いつも私のことを気にかけてくださいます。私はもともととても悲観的な人間で、心の中でずっと愛に飢えていました。教会の中で、少しずつ愛されていることを感じ、まるでゆっくり充電されていくようでした。結婚、仕事、日本での生活など、心配なことは今もあります。でも、もう一人で抱えているとは感じなくなりました。以前はまず人の欠点に目が行っていましたが、今はまず人の良いところも見るようになりました。人の心は本当に変わるのだと、私は自分自身を通して知りました。</p>
+<p data-i="f10">2021年に、神さまが私の心に呼びかけてくださったのだとすれば、TMCでは、神さまは程先生と奥様、そして兄弟姉妹の手を通して、私をご自分の家に導き入れてくださいました。</p>
+<p data-i="f11">少し前、アメリカのある教会の潘先生ご夫妻と陳兄弟ご夫妻が、短期宣教で日本に来られました。程先生の紹介で、私に会いに来てくださいました。私の住んでいる所はとても不便で、電車に乗ったあと、さらにバスに乗り換えなければなりません。ふだん友だちを誘っても、みんな遠いと言います。でも、あの4人はもう若くないのに、わざわざ私の家まで訪ねて来てくださり、食事までごちそうしてくださいました。それまで一度も会ったことがなかったのに、まるで家族のように、私の日本での生活を気にかけてくださいました。私は身をもって知りました。あの宣教師たちが持っていた愛は、今も続いているのだと。</p>
+<p data-i="f12">あの頃の「彼らはいったい何を信じていたのか」という問いから始まって、私は何年も探し続けてきました。今は、彼らが信じていたのはイエスさまだったと知っています。私がずっと探していたあの光も、イエスさまだと信じています。</p>
+<p data-i="f13">以前の私は、物事を見るとき、いつも社会や他人のことばかり見ていました。この数か月、聖書を読み、説教を聞く中で、ようやく自分自身を振り返るようになりました。私はいつも自分が正しいと思っていましたが、実はよく間違っていました。私は、自分が罪人であることを認めます。自分の力では自分を救うことができず、イエスさまに救っていただく必要があります。まだ少ししかわかっていないことも多く、信仰もゆっくり育っているところです。それでも私はイエスさまを信じ、これからイエスさまについて歩んでいきたいと思います。</p>
+<p data-i="f14">ですから今日、私は神さまと皆さんの前で洗礼を受け、イエス・キリストが私の救い主であることを、公に告白します。程先生と奥様、聖書を読む会の皆さん、そして私を気にかけてくださったすべての兄弟姉妹に、心から感謝します。</p>
+</div>
+</details>
 </article>
 <article id="en" lang="en">
 <p class="kicker">December 20, 2026 · TMC</p>
 <h1>Baptism Testimony</h1>
 <p class="name">Sean HU</p>
 <hr class="rule">
-<p data-i="1">Hello, brothers and sisters. My name is Sean HU. I first became interested in the Christian faith because I heard the stories of a group of missionaries. More than a hundred years ago, they came to China from far away. Some of them stayed there for decades. Some of them even gave their lives in China.</p>
-<p data-i="2">I heard these stories in 2021. At that time, I happened to see someone on YouTube talking about the Japanese thinker Fukuzawa Yukichi and his idea of "leaving Asia and joining Europe." I was amazed. So long ago, someone had already criticized East Asia's old culture that sharply. So I went looking for other people's videos. The creator I found next also talked about Fukuzawa, but he talked even more about China's own history. It was from him that I heard what the missionaries who came to China in the late Qing dynasty had done.</p>
-<p data-i="3">Back then, China was poor and backward. Even in a city like Beijing, there wasn't a single real hospital, or a single real modern school. Favoring sons over daughters was common, and girls usually weren't allowed to go to school. A newborn baby girl might be abandoned, or even drowned. Many girls had their feet bound by their families when they were still very young. In the cities and in the countryside, among the rich and the poor, these things were passed down from generation to generation, and people had long taken them for granted. When the missionaries came, from the cities to the most remote villages, they built hospitals and schools, let girls go to school too, fought against foot-binding, and took in abandoned baby girls and raised them.</p>
-<p data-i="4">I was deeply shaken. Think about it: if they had stayed in their own countries, their lives would have been much more comfortable, with their families and friends around them. Why were they willing to give all that up, and go to a place so far away and so poor, where they couldn't even speak the language, to care for people they had never met? What did they believe, that made them willing to live their whole lives like this? I couldn't understand it at the time, so I started searching everywhere for stories of missionaries.</p>
-<p data-i="5">For those few months, I read about many missionaries, and the more I read, the more my heart burned within me. Little by little, I came to see that everything they did came from God's love. But I didn't yet understand what the Bible says about salvation.</p>
-<p data-i="6">Before that, I had spent several years watching online content about society and political systems. I thought the situation Chinese people face today came from problems in the system, and I even thought I had found the light. But as I learned this history, I slowly began to understand: the deeper reason is that people don't know God. The old light made less sense the longer I looked at it. This time, it wasn't that I had found a light on my own. A light had shone into my heart, and it never went out. Looking back now, I believe that was God calling me.</p>
-<p data-i="7">In 2022 I came to Japan. But for more than three years after that, I never walked into a church. In those years I slept very badly. Many nights I couldn't sleep at all, and I was exhausted during the day. I saw several doctors. Last year I changed jobs, and I spent a whole year slowly getting my health and my life back on track. Once my work and my health were stable, I finally walked into a church this year.</p>
-<p data-i="8">The first church I went to mostly used English and Japanese. I went for a little over two months, but because of the language barrier, I felt I couldn't really go deeper in my faith. In mid-July this year, I came to TMC, where there's a Chinese-speaking pastor. Looking back now, I believe it was also God's plan that I didn't walk into a church a few years earlier. TMC is so far from my home that I could hardly have found it on my own, but this year ChatGPT recommended it to me. Maybe God wasn't just waiting for me — He was also waiting for ChatGPT to get an upgrade. When the time was right, He brought me to Pastor Cheng and his wife.</p>
-<p data-i="9">TMC isn't a big church, but over these past few months, Pastor Cheng and his wife have guided me step by step. They've taken me along to read the Bible, to pray, to attend classes, and to hear sermons — to all kinds of gatherings, big and small, and even to a retreat. They also brought me to a Bible study group and introduced me to many different brothers and sisters. The group meets at a place provided by a brother, and he often brings vegetables he grows himself to share with everyone. The brothers and sisters have often cared for me, too. I've always been a very pessimistic person, and deep down I've always felt a lack of love. At church, little by little, I've come to feel loved. It's like I'm slowly being recharged. Marriage, work, my life in Japan — the things I worry about are still there, but I no longer feel I'm carrying them alone. I used to notice people's faults first. Now I also look for their good points first. I've seen in my own life that a person's heart really can change.</p>
-<p data-i="10">If in 2021 God called me in my heart, then here at TMC, God has used the hands of Pastor Cheng, his wife, and the brothers and sisters to bring me into His home.</p>
-<p data-i="11">Not long ago, Pastor Pan and his wife, and Brother Chen and his wife, from a church in the United States, came to Japan on a short-term mission trip. Pastor Cheng introduced them, and they came to visit me. I live way out — after the train, you still have to take a bus. When I invite friends over, they usually say it's too far. But these four, who aren't young anymore, came all the way to my home, and even treated me to a meal. We had never met before, yet they cared about my life in Japan like family. I saw with my own eyes that the love those missionaries had is still going on today.</p>
-<p data-i="12">It all started with that question back then: "What did they believe?" I searched for several years. Now I know that what they believed in was Jesus — and the light I had been looking for, I believe, is Jesus too.</p>
-<p data-i="13">I used to look at problems by looking at society and at other people. These past few months, as I've read the Bible and listened to sermons, I've finally turned to look at myself. I always thought I was right, but I was often wrong. I admit that I am a sinner. I can't save myself; I need Jesus to save me. I still understand only a little, and my faith is still slowly growing, but I'm willing to believe in Jesus and follow Him from now on.</p>
-<p data-i="14">So today, before God and all of you, I am being baptized, and publicly confessing that Jesus Christ is my Savior. Thank you, Pastor Cheng and Mrs. Cheng. Thank you to the Bible study group, and to all the brothers and sisters who have cared for me.</p>
+<p data-i="s1">Hello, brothers and sisters. My name is Sean HU. I first became interested in the Christian faith because, in 2021, I heard the stories of a group of missionaries. More than a hundred years ago, they came to China. Back then, even in a city like Beijing, there wasn't a single real hospital. Girls usually weren't allowed to go to school, and many had their feet bound when they were still very young. A newborn baby girl might be abandoned, or even drowned. The missionaries went all the way to remote villages. They built hospitals and schools, let girls go to school too, fought against foot-binding, and took in abandoned baby girls and raised them.</p>
+<p data-i="s2">I was deeply shaken. Why were they willing to give up a comfortable life, and go to a place so far away and so poor, where they couldn't even speak the language, to care for people they had never met? What did they believe? I started searching everywhere for stories of missionaries, and little by little, I came to see that everything they did came from God's love. Before that, I thought the situation Chinese people face today came from problems in the system, and I even thought I had found the light. But as I learned this history, I came to understand: the deeper reason is that people don't know God. Looking back now, I believe that was God calling me.</p>
+<p data-i="s3">In 2022 I came to Japan, but for more than three years after that, I never walked into a church. In those years I slept very badly. Then in July this year, ChatGPT recommended TMC to me, even though it's far from my home. Maybe God wasn't just waiting for me — He was also waiting for ChatGPT to get an upgrade.</p>
+<p data-i="s4">Over these past few months, Pastor Cheng and his wife have guided me step by step — to read the Bible, to pray, and to hear sermons. They also brought me to a Bible study group, and the brothers and sisters have often cared for me. I have always been a very pessimistic person, and deep down I have always felt a lack of love. At church, little by little, I have come to feel loved. It's like I'm slowly being recharged. Marriage, work — the things I worry about are still there, but I no longer feel I'm carrying them alone.</p>
+<p data-i="s5">Not long ago, Pastor Pan and his wife, and Brother Chen and his wife, came to Japan on a short-term mission trip. They came all the way to my home, which is really far out, just to visit me. I saw with my own eyes that the love those missionaries had is still going on today.</p>
+<p data-i="s6">It all started with that question: "What did they believe?" I searched for several years. Now I know that what they believed in was Jesus — and the light I had been looking for, I believe, is Jesus too. These past few months, as I have read the Bible and listened to sermons, I have also started to look at myself. I always thought I was right, but I was often wrong. I admit that I am a sinner. I can't save myself; I need Jesus to save me. My faith is still slowly growing, but I'm willing to believe in Jesus and follow Him from now on.</p>
+<p data-i="s7">So today, before God and all of you, I am being baptized, and publicly confessing that Jesus Christ is my Savior. Thank you, Pastor Cheng and Mrs. Cheng. Thank you to the Bible study group, and to all the brothers and sisters who have cared for me.</p>
+<details class="full-ver">
+<summary>Read the full detailed version</summary>
+<div class="full-body">
+<p class="full-note">Below is the longer, more detailed version (the version above is what I am sharing today):</p>
+<p data-i="f1">Hello, brothers and sisters. My name is Sean HU. I first became interested in the Christian faith because I heard the stories of a group of missionaries. More than a hundred years ago, they came to China from far away. Some of them stayed there for decades. Some of them even gave their lives in China.</p>
+<p data-i="f2">I heard these stories in 2021. At that time, I happened to see someone on YouTube talking about the Japanese thinker Fukuzawa Yukichi and his idea of "leaving Asia and joining Europe." I was amazed. So long ago, someone had already criticized East Asia's old culture that sharply. So I went looking for other people's videos. The creator I found next also talked about Fukuzawa, but he talked even more about China's own history. It was from him that I heard what the missionaries who came to China in the late Qing dynasty had done.</p>
+<p data-i="f3">Back then, China was poor and backward. Even in a city like Beijing, there wasn't a single real hospital, or a single real modern school. Favoring sons over daughters was common, and girls usually weren't allowed to go to school. A newborn baby girl might be abandoned, or even drowned. Many girls had their feet bound by their families when they were still very young. In the cities and in the countryside, among the rich and the poor, these things were passed down from generation to generation, and people had long taken them for granted. When the missionaries came, from the cities to the most remote villages, they built hospitals and schools, let girls go to school too, fought against foot-binding, and took in abandoned baby girls and raised them.</p>
+<p data-i="f4">I was deeply shaken. Think about it: if they had stayed in their own countries, their lives would have been much more comfortable, with their families and friends around them. Why were they willing to give all that up, and go to a place so far away and so poor, where they couldn't even speak the language, to care for people they had never met? What did they believe, that made them willing to live their whole lives like this? I couldn't understand it at the time, so I started searching everywhere for stories of missionaries.</p>
+<p data-i="f5">For those few months, I read about many missionaries, and the more I read, the more my heart burned within me. Little by little, I came to see that everything they did came from God's love. But I didn't yet understand what the Bible says about salvation.</p>
+<p data-i="f6">Before that, I had spent several years watching online content about society and political systems. I thought the situation Chinese people face today came from problems in the system, and I even thought I had found the light. But as I learned this history, I slowly began to understand: the deeper reason is that people don't know God. The old light made less sense the longer I looked at it. This time, it wasn't that I had found a light on my own. A light had shone into my heart, and it never went out. Looking back now, I believe that was God calling me.</p>
+<p data-i="f7">In 2022 I came to Japan. But for more than three years after that, I never walked into a church. In those years I slept very badly. Many nights I couldn't sleep at all, and I was exhausted during the day. I saw several doctors. Last year I changed jobs, and I spent a whole year slowly getting my health and my life back on track. Once my work and my health were stable, I finally walked into a church this year.</p>
+<p data-i="f8">The first church I went to mostly used English and Japanese. I went for a little over two months, but because of the language barrier, I felt I couldn't really go deeper in my faith. In mid-July this year, I came to TMC, where there's a Chinese-speaking pastor. Looking back now, I believe it was also God's plan that I didn't walk into a church a few years earlier. TMC is so far from my home that I could hardly have found it on my own, but this year ChatGPT recommended it to me. Maybe God wasn't just waiting for me — He was also waiting for ChatGPT to get an upgrade. When the time was right, He brought me to Pastor Cheng and his wife.</p>
+<p data-i="f9">TMC isn't a big church, but over these past few months, Pastor Cheng and his wife have guided me step by step. They've taken me along to read the Bible, to pray, to attend classes, and to hear sermons — to all kinds of gatherings, big and small, and even to a retreat. They also brought me to a Bible study group and introduced me to many different brothers and sisters. The group meets at a place provided by a brother, and he often brings vegetables he grows himself to share with everyone. The brothers and sisters have often cared for me, too. I've always been a very pessimistic person, and deep down I've always felt a lack of love. At church, little by little, I've come to feel loved. It's like I'm slowly being recharged. Marriage, work, my life in Japan — the things I worry about are still there, but I no longer feel I'm carrying them alone. I used to notice people's faults first. Now I also look for their good points first. I've seen in my own life that a person's heart really can change.</p>
+<p data-i="f10">If in 2021 God called me in my heart, then here at TMC, God has used the hands of Pastor Cheng, his wife, and the brothers and sisters to bring me into His home.</p>
+<p data-i="f11">Not long ago, Pastor Pan and his wife, and Brother Chen and his wife, from a church in the United States, came to Japan on a short-term mission trip. Pastor Cheng introduced them, and they came to visit me. I live way out — after the train, you still have to take a bus. When I invite friends over, they usually say it's too far. But these four, who aren't young anymore, came all the way to my home, and even treated me to a meal. We had never met before, yet they cared about my life in Japan like family. I saw with my own eyes that the love those missionaries had is still going on today.</p>
+<p data-i="f12">It all started with that question back then: "What did they believe?" I searched for several years. Now I know that what they believed in was Jesus — and the light I had been looking for, I believe, is Jesus too.</p>
+<p data-i="f13">I used to look at problems by looking at society and at other people. These past few months, as I've read the Bible and listened to sermons, I've finally turned to look at myself. I always thought I was right, but I was often wrong. I admit that I am a sinner. I can't save myself; I need Jesus to save me. I still understand only a little, and my faith is still slowly growing, but I'm willing to believe in Jesus and follow Him from now on.</p>
+<p data-i="f14">So today, before God and all of you, I am being baptized, and publicly confessing that Jesus Christ is my Savior. Thank you, Pastor Cheng and Mrs. Cheng. Thank you to the Bible study group, and to all the brothers and sisters who have cared for me.</p>
+</div>
+</details>
 </article>
 </main>
 <footer><span>Tokyo Multicultural Church · 2026.12.20</span></footer>
@@ -136,18 +185,25 @@ footer span{display:block;border-top:1px solid var(--rule);padding-top:1.25rem}
 (function(){
   var root=document.documentElement,META={zh:{tag:"zh-Hans",doc:"受洗见证 · 胡顺"},ja:{tag:"ja",doc:"洗礼の証し · 胡順"},en:{tag:"en",doc:"Baptism Testimony · Sean HU"}};
   var buttons=[].slice.call(document.querySelectorAll(".seg button"));
+  var fulls=[].slice.call(document.querySelectorAll("details.full-ver"));
   function headerBottom(){return document.querySelector("header").getBoundingClientRect().bottom}
   function show(lang){
     root.setAttribute("data-lang",lang);root.lang=META[lang].tag;document.title=META[lang].doc;
     buttons.forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.lang===lang))});
   }
-  function anchor(){  // 屏幕最上面那一段（被标题栏挡住的不算）和它露出来的位置
+  function anchor(){
     var top=headerBottom(),ps=document.querySelectorAll("#"+root.getAttribute("data-lang")+" p[data-i]");
     for(var k=0;k<ps.length;k++){var r=ps[k].getBoundingClientRect();
-      if(r.bottom>top+8)return{i:ps[k].dataset.i,top:top,before:r.top>=top,off:r.top-top,frac:(top-r.top)/r.height};}
+      if(r.height>0&&r.bottom>top+8)return{i:ps[k].dataset.i,top:top,before:r.top>=top,off:r.top-top,frac:(top-r.top)/r.height};}
     return null;
   }
   function flash(p){p.classList.add("here");requestAnimationFrame(function(){requestAnimationFrame(function(){p.classList.remove("here")})})}
+  fulls.forEach(function(d){
+    d.addEventListener("toggle",function(){
+      var st=d.open;
+      fulls.forEach(function(o){if(o!==d&&o.open!==st)o.open=st});
+    });
+  });
   function choose(lang){
     var cur=root.getAttribute("data-lang");if(lang===cur)return;
     var a=window.scrollY>4?anchor():null;
@@ -155,7 +211,10 @@ footer span{display:block;border-top:1px solid var(--rule);padding-top:1.25rem}
     try{localStorage.setItem("testimony-lang",lang)}catch(e){}
     try{history.replaceState(null,"","#"+lang)}catch(e){}
     if(!a)return;
-    var p=document.querySelector("#"+lang+" p[data-i='"+a.i+"']"),r=p.getBoundingClientRect();
+    var p=document.querySelector("#"+lang+" p[data-i='"+a.i+"']");
+    if(!p)return;
+    var r=p.getBoundingClientRect();
+    if(r.height===0)return;
     var y=a.before?r.top-a.top-a.off:r.top+a.frac*r.height-a.top;
     window.scrollTo(0,Math.max(0,window.scrollY+y));
     flash(p);
